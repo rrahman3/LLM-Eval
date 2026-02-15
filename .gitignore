@@ -1,0 +1,111 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+conda/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Logs & Output
+logs/
+*.log
+*.out
+*.err
+slurm_*
+qwen_*
+
+# Model Cache & Weights
+models/
+*.bin
+*.safetensors
+*.pt
+.cache/
+huggingface_hub_cache/
+
+# Temporary Files
+*.tmp
+*.temp
+*~
+.tmp/
+tmp/
+
+# OS Files
+.DS_Store
+desktop.ini
+.directory
+
+# Environment Files
+.env
+.env.local
+*.env
+
+# SLURM Output
+slurm-*.out
+slurm-*.err
+job_*.log
+
+# Debugging
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Performance & Profiling
+*.prof
+*.pstats
+perf.data
+perf.data.old
+
+# Test Results
+test-results/
+test_results/
+
+# Misc
+*.pickle
+*.pkl
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
